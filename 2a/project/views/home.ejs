@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Templating Example</title>
+  </head>
+  <body>
+    <h1>Welcome, <%= user %>!</h1>
+
+    <h2>Your Items:</h2>
+    <ul>
+      <% items.forEach(item => { %>
+        <li><%= item %></li>
+      <% }) %>
+    </ul>
+  </body>
+</html>
